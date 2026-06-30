@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #5c3a21;
+  --color-brand-secondary: #8b5e34;
+  --color-brand-accent: #c79a63;
+  --color-brand-bg: #faf7f2;
+  --color-brand-section: #f4ede3;
+  --color-brand-text: #2d2118;
+  
+  --font-sans: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --font-decorative: "Cinzel", serif;
+}
+
+/* Custom Wood Grain Texture Patterns & Elegant Ornamentations */
+.wood-texture-light {
+  background-color: #faf7f2;
+  background-image: 
+    linear-gradient(90deg, rgba(139, 94, 52, 0.05) 1px, transparent 1px),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='200' viewBox='0 0 400 200'%3E%3Cpath d='M0 10 Q100 8 200 12 T400 10 M0 30 Q80 28 200 35 T400 30 M0 50 Q120 54 200 48 T400 52 M0 70 Q90 68 200 75 T400 70 M0 90 Q150 94 200 88 T400 92 M0 110 Q80 108 200 115 T400 110 M0 130 Q140 134 200 128 T400 132 M0 150 Q100 148 200 155 T400 150 M0 170 Q160 174 200 168 T400 172 M0 190 Q90 188 200 195 T400 190' fill='none' stroke='%238b5e34' stroke-width='0.5' stroke-opacity='0.06'/%3E%3Cpath d='M150 0 Q170 40 150 80 Q130 120 150 160 Q170 180 150 200' fill='none' stroke='%238b5e34' stroke-width='0.4' stroke-opacity='0.04'/%3E%3C/svg%3E");
+  background-size: 150px auto, 400px 200px;
+}
+
+.wood-texture-dark {
+  background-color: #5c3a21;
+  background-image: 
+    linear-gradient(90deg, rgba(250, 247, 242, 0.04) 1px, transparent 1px),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='200' viewBox='0 0 400 200'%3E%3Cpath d='M0 10 Q100 8 200 12 T400 10 M0 30 Q80 28 200 35 T400 30 M0 50 Q120 54 200 48 T400 52 M0 70 Q90 68 200 75 T400 70 M0 90 Q150 94 200 88 T400 92 M0 110 Q80 108 200 115 T400 110 M0 130 Q140 134 200 128 T400 132 M0 150 Q100 148 200 155 T400 150 M0 170 Q160 174 200 168 T400 172 M0 190 Q90 188 200 195 T400 190' fill='none' stroke='%23faf7f2' stroke-width='0.5' stroke-opacity='0.05'/%3E%3Cpath d='M150 0 Q170 40 150 80 Q130 120 150 160 Q170 180 150 200' fill='none' stroke='%23faf7f2' stroke-width='0.4' stroke-opacity='0.03'/%3E%3C/svg%3E");
+  background-size: 180px auto, 400px 200px;
+}
+
+/* Elegant border pattern using SVG */
+.border-ornament {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='12' viewBox='0 0 40 12'%3E%3Cpath d='M0 6c5-5 5 5 10 0s5-5 10 0 5-5 10 0 5-5 10 0' fill='none' stroke='%23c79a63' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  height: 12px;
+}
+
+.border-ornament-vertical {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='40' viewBox='0 0 12 40'%3E%3Cpath d='M6 0c-5 5 5 5 0 10s-5 5 0 10-5 5 0 10-5 5 0 10' fill='none' stroke='%23c79a63' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: repeat-y;
+  width: 12px;
+}
+
+/* Custom scrollbar to match the warm wood aesthetic */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #f4ede3;
+}
+::-webkit-scrollbar-thumb {
+  background: #8b5e34;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #5c3a21;
+}

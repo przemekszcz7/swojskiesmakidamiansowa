@@ -1,0 +1,6 @@
+{
+  "name": "Swojskie Smaki Damian Sowa",
+  "description": "Tradycyjny sklep mięsny i delikatesy regionalne w Bystrzycy Kłodzkiej oferujące świeże mięso, swojskie wędliny i produkty lokalne.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
